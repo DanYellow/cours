@@ -31,7 +31,9 @@
         <p class="h1">Partie 1 (cliquer pour afficher / cacher)</p>
       </summary>
       <ol class="liste-consignes">
-        <li>Créez une nouvelle page html ainsi qu'un fichier css. Liez les deux fichiers grâce à la balise &lt;link></li>
+        <li>Créez une nouvelle page html ainsi qu'un fichier css. Liez les deux fichiers grâce à la balise &lt;link>
+          <p class="note-information">Vous avez le raccourci <code>link:css</code> pour avoir la structure de la balise &lt;link>. Vous n'aurez qu'à compléter le code généré en écrivant le nom de votre fichier CSS.</p>
+        </li>
         <li>
           Rajoutez une balise &lt;a> permettant de faire une ancre au sein de
           cette page (comme le système de chapitre dans wikipedia). N'oubliez pas l'attribut "href" dont la valeur sera
@@ -126,7 +128,12 @@
         </li>
         <li>Partie C
             <ol>
-                <li>Dans la page crée dans la partie A, ajoutez un lien qui pointe vers un lien (externe ou interne) <span class="texte-gras">avec une ancre</span></li>
+                <li>
+                  Dans la page crée dans la partie A, ajoutez un lien qui pointe vers un lien (externe ou interne) <span class="texte-gras">avec une ancre</span>
+                  <p class="note-information">
+                    Lors du clic sur ce nouveau lien, nous souhaitons atterir directement sur l'élément ciblé. Comme pour <a href="https://www.cyu.fr/actualites/amia-academie-maitrise-intelligence-artificielle#section-quatre-enjeux-pour-une-intelligence-artificielle-souveraine-maitrisee-et-au-service-de-l-humain" target="_blank" rel="noopener noreferrer">ce lien (ouverture dans un nouvel onglet).</a>
+                  </p>
+                </li>
             </ol>
         </li>
       </ul>
@@ -144,6 +151,23 @@
               <a href="https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Selectors/:target" target="_blank" rel="noopener noreferrer">Accéder à la documentation de la pseudo-classe :target (ouverture dans un nouvel onglet) </a>
             </li>
           </ul>
+        </li>
+        <li>
+          Il arrive parfois que la barre de navigation sur un site reste toujours visible (voir site du dossier "scroll-offset", présent dans la ressource), ainsi avec ce système d'ancre, elle vient cacher l'endroit atteint. Pour pallier à ce problème, il existe la propriété CSS <code>scroll-padding</code>. Elle indique un décalage <span class="texte-gras">du navigateur</span> avec la cible de l'ancre.
+          Utilisez cette propriété pour décaler la position d'arrivée du défilement de la page.
+          <ul>
+            <li>
+              <a href="https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/scroll-padding" target="_blank" rel="noopener noreferrer">Accéder à la documentation de la propriété CSS "scroll-padding" (ouverture dans un nouvel onglet) </a>
+            </li>
+          </ul>
+          <div class="note-attention">
+            <p>Il existe également la propriété CSS "scroll-margin" qui, elle, permet de définir un décalage du défilement par élément et non au global comme pour "scroll-padding".</p>
+            <ul>
+            <li>
+              <a href="https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/scroll-margin" target="_blank" rel="noopener noreferrer">Accéder à la documentation de la propriété CSS "scroll-margin" (ouverture dans un nouvel onglet) </a>
+            </li>
+          </ul>
+          </div>
         </li>
       </ul>
     </details>
