@@ -13,7 +13,7 @@
 
 .bulle .txt-grand {
     font-size: 4.375rem;
-    color: black;
+    color: var(--black);
 }
 
 .bulle .txt-grand span,
@@ -25,7 +25,7 @@
 }
 
 .bulle .txt-petit {
-    color: black;
+    color: var(--black);
     font-size: 3.125rem;
 }
 

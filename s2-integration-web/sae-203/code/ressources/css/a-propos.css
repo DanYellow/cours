@@ -21,7 +21,7 @@
 }
 
 .liste-ancres a:hover {
-    color: black;
+    color: var(--black);
 }
 
 .img-quebec {

@@ -5,6 +5,10 @@
     box-sizing: border-box;
 }
 
+:root {
+    --black: #222222;
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     ::before,
@@ -22,6 +26,7 @@
 body {
     background-color: #fefefe;
     font-family: "Open Sans", sans-serif;
+    color: var(--black);
 }
 
 .conteneur-1280 {

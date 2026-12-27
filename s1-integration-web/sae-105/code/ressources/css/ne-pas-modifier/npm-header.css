@@ -25,7 +25,7 @@
 }
 
 .bulle .txt-petit {
-    color: black;
+    color: var(--black);
     font-size: 3.125rem;
 }
 
